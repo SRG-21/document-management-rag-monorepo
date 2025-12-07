@@ -11,7 +11,7 @@ pydantic-settings==2.1.0
 pyjwt==2.8.0
 
 # Hugging Face
-huggingface-hub==0.19.4
+huggingface-hub>=0.20.0
 
 # Vector Database
 qdrant-client==1.7.0
@@ -21,7 +21,7 @@ pdfminer.six==20221105
 python-docx==1.1.0
 
 # Async utilities
-anyio==4.1.0
+anyio==3.7.1
 
 # Environment variables
 python-dotenv==1.0.0
