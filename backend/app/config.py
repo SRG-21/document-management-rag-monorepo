@@ -38,9 +38,9 @@ class Settings(BaseSettings):
     ALLOWED_EXTENSIONS: list[str] = [".pdf", ".txt", ".docx"]
     
     # RAG Configuration
-    CHUNK_SIZE: int = 512
-    CHUNK_OVERLAP: int = 50
-    TOP_K_RESULTS: int = 5
+    CHUNK_SIZE: int = 800  # Increased for more context per chunk
+    CHUNK_OVERLAP: int = 100  # Increased overlap to reduce information loss
+    TOP_K_RESULTS: int = 8  # Retrieve more chunks for better context coverage
     
     # Rate Limiting
     RATE_LIMIT_REQUESTS_PER_MINUTE: int = 10
