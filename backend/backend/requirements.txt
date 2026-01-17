@@ -1,0 +1,38 @@
+# FastAPI and ASGI server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Pydantic and settings
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Authentication
+pyjwt==2.8.0
+
+# Hugging Face
+huggingface-hub>=0.20.0
+
+# Vector Database
+qdrant-client==1.7.0
+
+# Document processing
+pdfminer.six==20221105
+python-docx==1.1.0
+
+# Async utilities
+anyio==3.7.1
+
+# Environment variables
+python-dotenv==1.0.0
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
+
+# Code quality
+black==23.12.0
+isort==5.13.2
+flake8==6.1.0
+mypy==1.7.1
